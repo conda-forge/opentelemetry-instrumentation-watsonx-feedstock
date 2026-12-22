@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: opentelemetry-instrumentation-watsonx
-  version: "0.64.1"
+  version: "0.64.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/opentelemetry_instrumentation_watsonx-${{ version }}.tar.gz
-  sha256: ab3b32c499c1087b128229f2fcc0b4a12f8c1c5aa47d1e914ff692cbfea6af07
+  sha256: 21a7e4517f504d63dad4b306096c2ce4a530546fae723a4afc138cae0883a794
 
 build:
   number: 0
